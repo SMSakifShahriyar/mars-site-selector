@@ -1,0 +1,20 @@
+﻿# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+env/
+venv/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter (if you experiment)
+.ipynb_checkpoints/
+
+# Images you don’t want to push accidentally (comment out if you DO want them)
+*.tif
+*.tiff
